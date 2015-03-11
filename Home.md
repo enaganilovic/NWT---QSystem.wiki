@@ -1,8 +1,8 @@
 ##Dobrodošli na stranicu QSystem  
 
 
-[Opis teme i moduli](https://github.com/enaganilovic/NWT---QSystem/wiki/Opis-teme-i-moduli)  
-[Tehnološki stek](https://github.com/enaganilovic/NWT---QSystem/wiki/Tehnolo%C5%A1ki-stek)  
+* [Opis teme i moduli](https://github.com/enaganilovic/NWT---QSystem/wiki/Opis-teme-i-moduli)  
+* [Tehnološki stek](https://github.com/enaganilovic/NWT---QSystem/wiki/Tehnolo%C5%A1ki-stek)  
 
 
   
