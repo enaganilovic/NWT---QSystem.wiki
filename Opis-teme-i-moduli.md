@@ -3,7 +3,8 @@ QSistem je aplikacija koja omogućava brzo i efikasno pravljenje, pregledanje i 
 Nakon završenog testiranja, osobe koje su polagale testove će moći pristupiti evaluiranom urađenom testu, kako bi uvidjele svoje greške, te kako bi se riješile bilo kakve nedoumice ili spriječile malverzacije.  
 
 ###MODUL 1: Registracija i login
-Korisnik se može prijaviti na sistem kao administrator ili obični korisnik unoseći šifru i username ukoliko je već registrovan u bazi podataka. Ukoliko korisnik nije registrovan, potrebno je da registraciju izvrši unosom imena i prezimena, username-a, e-mail adrese, te lozinke.    Password se čuva kao string u DB. Prvo se hash-ira koristeći SHA-3 algoritam a zatim se pohranjuje u tabelu korisnika.
+Korisnik se može prijaviti na sistem kao administrator ili obični korisnik unoseći šifru i username ukoliko je već registrovan u bazi podataka. Ukoliko korisnik nije registrovan, potrebno je da registraciju izvrši unosom imena i prezimena, username-a, e-mail adrese, te lozinke.     
+Password se čuva kao string u DB. Prvo se hash-ira koristeći SHA-3 algoritam a zatim se pohranjuje u tabelu korisnika.    
 Provjeru autentičnosti korisnika vršimo tako što dobijemo password string iz prijave korisnika, zatim provjeravamo DB za uneseni username, dobijemo korisnika iz DB, nađemo password salt povezan sa tim korisnikom, kombinujemo password string i salt za generisanje hash-a, zatim konačno uporedimo generisan hash sa DB verzijom i ako su isti utvrdimo autentičnost ako ne obavjestimo o nevažećoj prijavi.
 
 
