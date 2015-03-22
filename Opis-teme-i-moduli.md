@@ -12,19 +12,14 @@ Provjeru autentičnosti korisnika vršimo tako što dobijemo password string iz 
 
 Svi prijavljeni korisnici imati će iste privilegije. Svaki korisnik moći će da vrši manipulaciju nad grupama i testovima. Pristupanjem modulu za testove, korisnik može da vrši izradu testa, modifikovanje postojućeg testa koji je izradio, pristupanje polaganju testa te pretraživanje testova. 
 Svaki korisnik će takođe moći da pristupi manipulaciji nad grupama. Grupe se mogu kreirati, modifikovati i brisati. Grupa će da sadrže korisnike koji pristupaju polaganju testova iz iste oblasti. Kako bi korisnik mogao da se prijavi za polaganje testa, mora da bude u grupi koja je vezana za isti.
+ 
 
-###MODUL 3: Admin modul
-Kreiranje testa  
-Izmjena testa  
-Brisanje testa  
-Pretraga testa  
-
-###MODUL 4: Feed modul
+###MODUL 3: Feed modul
   
 Svi prijavljeni korisnici mogu pristupiti news feed-u na početnoj stranici.
 Na neews feed-u će korisnik moći da pregleda zahtjeve drugih korisnika, za polaganje testa koji je isti napravio. Vlasnik testa može da odbije ili prihvati zahtjev. Tada korisnik, koji je uputio zahtjev za polaganje testa, na svom news feed-u dobija obavještenje da li je zahtjev odbijen ili prihvaćen. Ukoliko korisnik prilikom prijave za izradu testa primjeti da ne postoji grupa vezana za isti, on vlasniku testa šalje obavještenje da napravi i grupu. To obavještenje takođe se pojavljuje u vidu notifikacije na news feed-u vlasnika testa.
 
 
-###MODUL 5: Polaganje testa  
+###MODUL 4: Polaganje testa  
   
 Izrada testova će biti omogućena na posebnom modulu koji je namjenjen za to. Korisnik, kome je odobreno polaganje testa, pristupa izradi istog u tačno predviđeno vrijeme za to. Test se polaže uz veremensko ograničenje po principu multiple choice odgovora. Nakon isteka predviđenog vremena, ukoliko korisnik nije proslijedio odgovore, to će biti učinjeno automatski. Korisnik u svakom trenutku ima uvid u preostalo vrijeme za polaganje testa.Nakon što je vrijeme isteklo, korisnik biva obavješten o rezultatima polaganog testa, dobija uvid u tačne odgovore, kako bi se spriječile malverzacije i omogućen mu je pregled rang liste svih korisnika koji su pristupili testu.
