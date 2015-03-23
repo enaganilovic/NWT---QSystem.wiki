@@ -1,1 +1,0 @@
-[LALA](https://github.com/enaganilovic/NWT---QSystem/blob/master/script.sql)
