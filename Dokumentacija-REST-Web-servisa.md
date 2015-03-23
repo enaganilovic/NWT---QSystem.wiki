@@ -85,7 +85,7 @@
 -tip metode: POST    
 -tip odgovora: XML    
 ###3.5 DeleteQuestion    
--briše opitanje    
+-briše pitanje    
 -putanja: localhost/api/Question/{id}    
 -parametar: id    
 -tip metode: DELETE    
