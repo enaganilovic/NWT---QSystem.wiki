@@ -1,24 +1,24 @@
 USE [master]
-GO
-/****** Object:  Database [QuestionSystem]    Script Date: 17.3.2015 23:51:20 ******/
-CREATE DATABASE [QuestionSystem]
- CONTAINMENT = NONE
- ON  PRIMARY 
-( NAME = N'QuestinSystem', FILENAME = N'c:\Program Files\Microsoft SQL Server\MSSQL11.SQLEXPRESS\MSSQL\DATA\QuestinSystem.mdf' , SIZE = 5120KB , MAXSIZE = UNLIMITED, FILEGROWTH = 1024KB )
- LOG ON 
+GO  
+/****** Object:  Database [QuestionSystem]    Script Date: 17.3.2015 23:51:20 ******/  
+CREATE DATABASE [QuestionSystem]  
+ CONTAINMENT = NONE  
+ ON  PRIMARY   
+( NAME = N'QuestinSystem', FILENAME = N'c:\Program Files\Microsoft SQL Server\MSSQL11.SQLEXPRESS\MSSQL\DATA\QuestinSystem.mdf' , SIZE = 5120KB , MAXSIZE = UNLIMITED, FILEGROWTH = 1024KB )  
+ LOG ON   
 ( NAME = N'QuestinSystem_log', FILENAME = N'c:\Program Files\Microsoft SQL Server\MSSQL11.SQLEXPRESS\MSSQL\DATA\QuestinSystem_log.ldf' , SIZE = 1024KB , MAXSIZE = 2048GB , FILEGROWTH = 10%)
-GO
-ALTER DATABASE [QuestionSystem] SET COMPATIBILITY_LEVEL = 110
-GO
-IF (1 = FULLTEXTSERVICEPROPERTY('IsFullTextInstalled'))
-begin
-EXEC [QuestionSystem].[dbo].[sp_fulltext_database] @action = 'enable'
-end
-GO
-ALTER DATABASE [QuestionSystem] SET ANSI_NULL_DEFAULT OFF 
-GO
-ALTER DATABASE [QuestionSystem] SET ANSI_NULLS OFF 
-GO
+GO  
+ALTER DATABASE [QuestionSystem] SET COMPATIBILITY_LEVEL = 110  
+GO  
+IF (1 = FULLTEXTSERVICEPROPERTY('IsFullTextInstalled'))  
+begin  
+EXEC [QuestionSystem].[dbo].[sp_fulltext_database] @action = 'enable'  
+end   
+GO  
+ALTER DATABASE [QuestionSystem] SET ANSI_NULL_DEFAULT OFF   
+GO  
+ALTER DATABASE [QuestionSystem] SET ANSI_NULLS OFF   
+GO  
 ALTER DATABASE [QuestionSystem] SET ANSI_PADDING OFF 
 GO
 ALTER DATABASE [QuestionSystem] SET ANSI_WARNINGS OFF 
