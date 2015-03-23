@@ -1,1 +1,1 @@
-![ERD](http://pokit.org/get/?12b1ba4331232323580573443bea1642.jpg)
+![ERD](http://pokit.org/get/img/12b1ba4331232323580573443bea1642.jpg)
