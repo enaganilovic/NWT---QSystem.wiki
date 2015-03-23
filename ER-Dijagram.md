@@ -1,1 +1,1 @@
-![ERD](http://postimg.org/image/5ui4p0hod/)
+![ERD](http://postimg.org/image/5ui4p0hod.jpg)
