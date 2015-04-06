@@ -122,95 +122,95 @@
 -tip metode: DELETE    
 -tip odgovora: JSON    
 
-##5. CourseController
-###5.1 GetCours
--vraća sve kurseve
--putanja: localhost/api/Course
--tip metode: GET
--vraća JSON
-###5.2 GetCours
--vraća kurs
--putanja: localhost/api/Course/{id}
--parametar: id
--tip metode: GET
--vraća JSON
-###5.3 PutCours
--ažurira kurseve
--putanja: localhost/api/Course/{id, cours}
--parametar: id, kurs(Course cours)
--tip metode: PUT
--tip odgovora: JSON
-###5.4 PostCours
--kreira kurs
--putanja: localhost/api/Course/{cours}
--parametar: kurs(Course cours)
--tip metode: POST
--tip odgovora: JSON
-###5.5 DeleteCours
--briše kurs
--putanja: localhost/api/Course/{id}
--parametar: id kursa
--tip metode: DELETE
--tip odgovora: JSON
+##5. CourseController    
+###5.1 GetCours    
+-vraća sve kurseve    
+-putanja: localhost/api/Course    
+-tip metode: GET    
+-vraća JSON    
+###5.2 GetCours    
+-vraća kurs    
+-putanja: localhost/api/Course/{id}    
+-parametar: id    
+-tip metode: GET    
+-vraća JSON    
+###5.3 PutCours    
+-ažurira kurseve    
+-putanja: localhost/api/Course/{id, cours}    
+-parametar: id, kurs(Course cours)    
+-tip metode: PUT    
+-tip odgovora: JSON    
+###5.4 PostCours    
+-kreira kurs    
+-putanja: localhost/api/Course/{cours}    
+-parametar: kurs(Course cours)    
+-tip metode: POST    
+-tip odgovora: JSON    
+###5.5 DeleteCours    
+-briše kurs    
+-putanja: localhost/api/Course/{id}    
+-parametar: id kursa    
+-tip metode: DELETE    
+-tip odgovora: JSON    
+   
+##6. FinishedTestController    
+###6.1 GetFinishedTests    
+-vraća sve gotove testove    
+-putanja: localhost/api/FinishedTests    
+-tip metode: GET    
+-vraća JSON     
+###6.2 GetFinishedTest    
+-vraća gotov test    
+-putanja: localhost/api/FinishedTests/{id}    
+-parametar: id    
+-tip metode: GET    
+-vraća JSON    
+###6.3 PutFinishedTest    
+-ažurira gotov test    
+-putanja: localhost/api/FinishedTests/{id, finishedtest}    
+-parametar: id, gotov test(FinishedTests finishedtest)    
+-tip metode: PUT    
+-tip odgovora: JSON    
+###6.4 PostFinishedTest    
+-kreira gotov test    
+-putanja: localhost/api/FinishedTests/{finishedtest}    
+-parametar: gotov test(FinishedTests finishedtest)    
+-tip metode: POST    
+-tip odgovora: JSON    
+###6.5 DeleteFinishedTest    
+-briše gotov test    
+-putanja: localhost/api/FinishedTests/{id}    
+-parametar: id    
+-tip metode: DELETE    
+-tip odgovora: JSON    
 
-##6. FinishedTestController
-###6.1 GetFinishedTests
--vraća sve gotove testove
--putanja: localhost/api/FinishedTests
--tip metode: GET
--vraća JSON
-###6.2 GetFinishedTest
--vraća gotov test
--putanja: localhost/api/FinishedTests/{id}
--parametar: id
--tip metode: GET
--vraća JSON
-###6.3 PutFinishedTest
--ažurira gotov test
--putanja: localhost/api/FinishedTests/{id, finishedtest}
--parametar: id, gotov test(FinishedTests finishedtest)
--tip metode: PUT
--tip odgovora: JSON
-###6.4 PostFinishedTest
--kreira gotov test
--putanja: localhost/api/FinishedTests/{finishedtest}
--parametar: gotov test(FinishedTests finishedtest)
--tip metode: POST
--tip odgovora: JSON
-###6.5 DeleteFinishedTest
--briše gotov test
--putanja: localhost/api/FinishedTests/{id}
--parametar: id
--tip metode: DELETE
--tip odgovora: JSON
-
-##7. NotificationController 
-###7.1 GetNotifications
--vraća sve notifikacije
--putanja: localhost/api/Notification
--tip metode: GET
--vraća JSON
-###7.2 GetNotification
--vraća notifikaciju
--putanja: localhost/api/Notification/{id}
--parametar: id
--tip metode: GET
--vraća JSON
-###7.3 PutNotification
--ažurira notifikacije
--putanja: localhost/api/Notification/{id, notification}
--parametar: id, notifikacija(Notification notification)
--tip metode: PUT
--tip odgovora: JSON
-###7.4 PostNotification
--kreira notifikaciju
--putanja: localhost/api/Notification/{notification}
--parametar: notifikacija(Notification notification)
--tip metode: POST
--tip odgovora: JSON
-###7.5 DeleteNotification
--briše notifikaciju
--putanja: localhost/api/Notification/{id}
--parametar: id
--tip metode: DELETE
--tip odgovora: JSON
+##7. NotificationController     
+###7.1 GetNotifications    
+-vraća sve notifikacije    
+-putanja: localhost/api/Notification    
+-tip metode: GET    
+-vraća JSON    
+###7.2 GetNotification    
+-vraća notifikaciju    
+-putanja: localhost/api/Notification/{id}    
+-parametar: id    
+-tip metode: GET    
+-vraća JSON    
+###7.3 PutNotification    
+-ažurira notifikacije    
+-putanja: localhost/api/Notification/{id, notification}    
+-parametar: id, notifikacija(Notification notification)    
+-tip metode: PUT    
+-tip odgovora: JSON    
+###7.4 PostNotification    
+-kreira notifikaciju    
+-putanja: localhost/api/Notification/{notification}    
+-parametar: notifikacija(Notification notification)    
+-tip metode: POST    
+-tip odgovora: JSON    
+###7.5 DeleteNotification    
+-briše notifikaciju    
+-putanja: localhost/api/Notification/{id}    
+-parametar: id    
+-tip metode: DELETE    
+-tip odgovora: JSON    
